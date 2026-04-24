@@ -10,6 +10,7 @@ func (g *GameScene) checkCollision(obj, against *resolv.Circle) bool {
 				return true
 			},
 		})
+
 	}
 	return obj.IntersectionTest(resolv.IntersectionTestSettings{
 		TestAgainst: obj.SelectTouchingCells(1).FilterShapes(),

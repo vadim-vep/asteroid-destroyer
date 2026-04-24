@@ -4,7 +4,7 @@ import "github.com/solarlune/resolv"
 
 var (
 	PlayerTag      = resolv.NewTag("player")
-	AlientTag      = resolv.NewTag("alien")
+	AlienTag       = resolv.NewTag("alien")
 	LaserTag       = resolv.NewTag("laser")
 	MeteorTag      = resolv.NewTag("meteor")
 	SmallMeteorTag = resolv.NewTag("smallmeteor")
